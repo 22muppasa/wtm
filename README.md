@@ -1,6 +1,10 @@
 # WTM — What’s the Move?
 
-WTM learns what you actually enjoy doing. Snap a Move, rate the memory, watch your Tasteprint take shape, and find the overlap with your people. Public Moves become a visual profile of your niche interests, while travel mode carries the same taste into a new city.
+An Expo and TypeScript demo for choosing activities with friends. Rank past experiences, build a preference profile and find a plan that works for the group. The app uses local seed data.
+
+**One design decision** · A popular option can be a terrible fit for one friend. The [ranking engine](src/services/engine.ts) rewards the lowest individual fit and subtracts 22% of the gap between that score and the group average. Budget, time, energy and distance constrain the candidate list.
+
+[14 engine tests](tests/engine.test.ts) cover ranking, normalization, fairness, repetition and constraints. [Preview the flow](#the-demo-loop) or [run the checks](#checks).
 
 ## Run it
 
